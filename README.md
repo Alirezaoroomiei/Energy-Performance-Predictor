@@ -18,11 +18,6 @@ Each model uses min-max normalization followed by EBM regression for interpretab
 - Local explanation from `explain_local()`
 - Sensitivity mini-analysis with ±10% perturbations for EUI
 
-## Deployment Instructions for Streamlit Cloud
-1. Upload the `Mine app` folder to a GitHub repository.
-2. In Streamlit Cloud, create a new app and point the entry file to `app.py`.
-3. Streamlit Cloud will install dependencies from `requirements.txt` automatically.
-4. Confirm that the `models/`, `data/`, and `utils/` folders are included in the repository.
 
 ## Credits
 Developed by:
